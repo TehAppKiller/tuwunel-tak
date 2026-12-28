@@ -54,7 +54,7 @@ With default snapd installation:
 #### - Via shell
 In shell mode you can edit the file with Vim:
 ```
-sudo snap run --shell qbittorrent-tak.qbittorrent
+sudo snap run --shell tuwunel-tak.tuwunel
 vi $SNAP_DATA/etc/tuwunel/tuwunel.toml
 ```
 One help sheet of Vim commands available [here](https://devhints.io/vim).
